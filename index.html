@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Landing page</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Custom tailwindcss start here -->
+  <style type="text/tailwindcss">
+    @theme {
+      --color-primary-gray: #353749;
+      --color-secondary-gray: #b1b2b9;
+      --color-primary-blue: #0c1634;
+      --color-secondary-blue: #193071;
+      --color-primary-red: #cc1609;
+      --color-secondary-red: #cb5549;
+      --color-light-blue: #3990a9;
+      --color-primary-cyan: #968b7c;
+      --color-secondary-white: #f9f9f9;
+
+      --shadow-primary: 0 4px 25px -4px rgba(0, 0, 0, 0.1);
+      --shadow-secondary: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+          0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+      --breakpoint-xs: 375px;
+      --breakpoint-sm: 480px;
+      --breakpoint-md: 650px;
+      --breakpoint-lg: 768px;
+      --breakpoint-xl: 1024px;
+      --breakpoint-2xl: 1320px;
+
+      --container-max-width: 1320px;
+      --container-padding-x: 1rem;
+    }
+    .container{
+      max-width: var(--container-max-width);
+      padding-left: var(--container-padding-x);
+      padding-right: var(--container-padding-x);
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+  <!-- Custom tailwindcss ended here -->
+</head>
+
+<body>
+  <!-- navber started here -->
+  <nav class=" container h-auto w-auto py-[26px] ">
+    <div class=" flex flex-row justify-between">
+      <div class=" flex flex-row items-center gap-x-4 ">
+        <img src="./logo.png" alt="not found" class=" w-12 h-12 object-cover rounded-[8px] ">
+        <h4 class=" text-primary-red text-[24px] leading-[100%] font-[590]">FileWisely</h4>
+      </div>
+      <ul class=" flex flex-row items-center gap-x-12">
+        <li class="text-lg font-[590] text-secondary-red hover:underline hover:underline cursor-pointer ">About</li>
+        <li class="text-lg font-[590] text-secondary-red hover:underline hover:underline cursor-pointer">How it works
+        </li>
+        <li class="text-lg font-[590] text-secondary-red hover:underline hover:underline cursor-pointer">Testimonial
+        </li>
+      </ul>
+      <div class="flex flex-row gap-x-2.5 items-center">
+        <button class="h-auto w-auto bg-primary-red border-[1px] border-transparent ease-in-out py-4 px-[40.5px] rounded-[8px] duration-300
+          text-white hover:border-solid hover:border-primary-red hover:bg-transparent hover:border-[1px] hover:text-primary-red 
+          text-base font-[590] cursor-pointer">
+          Sign in
+        </button>
+        <button class="h-auto w-auto bg-primary-red border-[1px] border-transparent ease-in-out py-4 px-[40.5px] rounded-[8px] duration-300
+          text-white hover:border-solid hover:border-primary-red hover:bg-transparent hover:border-[1px] hover:text-primary-red 
+          text-base font-[590] cursor-pointer">
+          Register
+        </button>
+      </div>
+    </div>
+  </nav>
+  <!-- navber ended here -->
+  <!-- section no 1 started here -->
+  <section style="background-image:url('./background.png'); background-size: cover; background-position: inherit;
+    background-repeat:no-repeat ;" class="container h-[851px] w-full ">
+    <div class="flex flex-col gap-y-10 pt-[52px] items-start">
+      <div class=" flex flex-col gap-y-5">
+        <h1 class=" text-secondary-red text-bold text-[74px] leading-[130%] max-w-[694px]">
+          Whoo Whoo here and we are ready</h1>
+        <p class="text-[28px] leading-[150%] font-[400] text-primary-cyan max-w-[779px]">
+          Al-powered help for claims, policy storage, and disaster readiness all in one secure vault.</p>
+      </div>
+      <button class="h-auto w-auto bg-primary-red border-[1px] border-transparent ease-in-out py-3 px-6 rounded-[8px] duration-300
+        text-white hover:border-solid hover:border-primary-red hover:bg-transparent hover:border-[1px] hover:text-primary-red 
+        text-base font-[590] cursor-pointer">
+        Get Early Access
+      </button>
+
+    </div>
+  </section>
+  <!-- section no 1 ended here -->
+
+  <!-- section no 2 started here -->
+  <section class="container h-auto w-auto py-[140px]">
+    <div class="flex flex-col gap-y-[60px] items-center  ">
+      <div class="flex flex-col gap-y-2.5 items-center">
+        <h1 class=" text-secondary-red text-bold text-[64px] leading-[140%] font-[700]">
+          Value Proposition</h1>
+        <p class="text-[28px] leading-[164%] font-[400] text-primary-cyan max-w-[613px] text-center">
+          Be prepared, stay organized, and make smarter decisions all in one secure platform.</p>
+      </div>
+      <div class="flex flex-row gap-x-6 items-center">
+        <div class=" h-auto w-auto bg-secondary-white p-[30px] rounded-[30px] flex flex-col gap-y-5 ">
+          <img src="./Frame.svg" class=" h-[60px] w-[60px]" alt="not found">
+          <h4 class="text-black text-[28px] text-semibold font-[590] leading-[150%]">Stay Ahead of Surprises</h4>
+          <p class="text-[28px] leading-[164%] font-[400] text-primary-cyan max-w-[364px] text-start">
+            Prepare for the unexpected with a tool that keeps you protected.</p>
+        </div>
+        <div class=" h-auto w-auto bg-secondary-white p-[30px] rounded-[30px] flex flex-col gap-y-5 ">
+          <img src="./Frame.svg" class=" h-[60px] w-[60px]" alt="not found">
+          <h4 class="text-black text-[28px] text-semibold font-[590] leading-[150%]">Keep Everything Organized</h4>
+          <p class="text-[28px] leading-[164%] font-[400] text-primary-cyan max-w-[364px] text-start">
+            Prepare for the unexpected with a tool that keeps you protected.</p>
+        </div>
+        <div class=" h-auto w-auto bg-secondary-white p-[30px] rounded-[30px] flex flex-col gap-y-5 ">
+          <img src="./Frame.svg" class=" h-[60px] w-[60px]" alt="not found">
+          <h4 class="text-black text-[28px] text-semibold font-[590] leading-[150%]">Gain the Upper Hand</h4>
+          <p class="text-[28px] leading-[164%] font-[400] text-primary-cyan max-w-[364px] text-start">
+            Get insights that help you make smarter insurance decisions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section no 2 ended here -->
+
+  <!-- section no 3 started here -->
+  <section class=" h-auto w-auto py-[140px]">
+    <div class=" container flex flex-row gap-x-[42.5px] ">
+      <div class=" flex flex-col gap-y-[23px]">
+        <div class=" flex flex-row p-[32px] bg-secondary-red rounded-[40px] gap-x-[32px]">
+          <img src="./Group.png" alt="000">
+          <div class=" flex flex-col gap-y-5 max-w-[436px] ">
+            <h4 class="text-[32px] text-bold font-[700] leading-[140%] text-white">Protect</h4>
+            <p class="text-[28px] leading-[164%] font-[400] text-white  text-start">
+              Get insights that help you make smarter insurance decisions.</p>
+          </div>
+        </div>
+        <div class=" flex flex-row p-[32px] bg-secondary-red rounded-[40px] gap-x-[32px]">
+          <img src="./Group (1).png" alt="000">
+          <div class=" flex flex-col gap-y-5 max-w-[436px] ">
+            <h4 class="text-[32px] text-bold font-[700] leading-[140%] text-white">Prepare</h4>
+            <p class="text-[28px] leading-[164%] font-[400] text-white  text-start">
+              Capture the condition of your property before
+              disaster strikes.</p>
+          </div>
+        </div>
+        <div class=" flex flex-row p-[32px] bg-secondary-red rounded-[40px] gap-x-[32px]">
+          <img src="./Group (2).png" alt="000">
+          <div class=" flex flex-col gap-y-5 max-w-[436px] ">
+            <h4 class="text-[32px] text-bold font-[700] leading-[140%] text-white">File</h4>
+            <p class="text-[28px] leading-[164%] font-[400] text-white  text-start">
+              Turn chaos into control when it matters most.</p>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-y-10  items-start">
+        <div class=" flex flex-col gap-y-5">
+          <h1 class=" text-secondary-red text-bold text-[62px] font-[700] leading-[140%]">
+            How It Works</h1>
+          <p class="text-[28px] leading-[150%] font-[400] text-primary-cyan max-w-[560px]">
+            Protect. Prepare. File. Instead of detailing features, keep it to outcomes.</p>
+        </div>
+        <button class="h-auto w-auto bg-primary-red border-[1px] border-transparent ease-in-out py-3 px-6 rounded-[8px] duration-300
+              text-white hover:border-solid hover:border-primary-red hover:bg-transparent hover:border-[1px] hover:text-primary-red 
+              text-base font-[590] cursor-pointer">
+          Join Waitlist
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+  <!-- section no 3 ended here -->
+
+  <!-- section no 4 started here -->
+  <section class="container h-auto w-auto py-[140px]">
+    <div class="flex flex-col gap-y-[60px] items-center  ">
+      <div class="flex flex-col gap-y-2.5 items-center">
+        <h1 class=" text-secondary-red text-bold text-[64px] leading-[140%] font-[700]">
+          Hear From Our Happy Clients</h1>
+      </div>
+      <div class="flex flex-row gap-x-6 items-center">
+        <div class=" h-auto w-auto bg-secondary-white p-[30px] rounded-[30px] flex flex-col gap-y-5 ">
+          <img src="./colon.png" class=" h-[60px] w-[60px]" alt="not found">
+          <h4 class="text-black text-[28px] text-semibold font-[510] text-medium leading-[164%] max-w-[568px]">"Finally,
+            an
+            app that
+            makes you feel in control of at themercy of the system. "</h4>
+        </div>
+        <div class=" h-auto w-auto bg-secondary-white p-[30px] rounded-[30px] flex flex-col gap-y-5 ">
+          <img src="./colon.png" class=" h-[60px] w-[60px]" alt="not found">
+          <h4 class="text-black text-[28px] text-semibold font-[510] text-medium leading-[164%] max-w-[568px]">
+            "FileWisely guided me
+            every step of the way and made it simple. "</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- section no 4 ended here -->
+
+
+  <!-- section no 5 started here -->
+  <footer class="h-auto w-auto bg-secondary-red py-[27px]">
+    <div class="flex flex-row items-center justify-center">
+      <img src="./copyright.png" alt="copyright">
+      <p class="text-white text-medium font-[510] text-[18px] leading-[164%]">2025 File wisely. All reserved.</p>
+    </div>
+
+  </footer>
+  <!-- section no 5 ended here -->
+
+
+
+</body>
+
+</html>
